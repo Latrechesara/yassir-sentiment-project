@@ -1,6 +1,7 @@
 # 🚕 Yassir Sentiment Analyzer — DziriBERT Intelligence
 
-![DziriBERT Sentiment Intelligence Dashboard](assets/banner.png)
+<img width="1376" height="768" alt="Gemini_Generated_Image_zp2unzp2unzp2unz" src="https://github.com/user-attachments/assets/c99b8117-b422-4e40-afc5-fe513802e9f4" />
+
 
 [![Hugging Face Spaces](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-yellow?style=for-the-badge)](https://huggingface.co/spaces/hellosara/yassir-sentiment-analyzer)
 [![Model](https://img.shields.io/badge/Model-alger--ia%2Fdziribert__sentiment-blue?style=for-the-badge)](https://huggingface.co/alger-ia/dziribert_sentiment)
@@ -43,26 +44,28 @@ yassir-sentiment-project/
 ├── .python-version       # Pinned Python runtime version
 └── README.md             # Project documentation
 
-
+```
 🚀 Quickstart & Local Installation
 This project uses uv for fast, deterministic Python environment management.
 
 1. Clone the repository
+   ```bash
 git clone [https://github.com/Latrechesara/yassir-sentiment-project.git](https://github.com/Latrechesara/yassir-sentiment-project.git)
 cd yassir-sentiment-project
-
-2. Sync dependencies
-
+```
+3. Sync dependencies
+```bash
 uv sync
-
+```
 3. Run the Gradio application
-
+```bash
 uv run python app.py
-
+```
 Once started, open your browser and navigate to the local port displayed in your terminal (typically http://127.0.0.1:7860).
 
 
 🛠️ Tech Stack
+
 Model & NLP: Hugging Face transformers, PyTorch, alger-ia/dziribert_sentiment
 
 Data Collection & Processing: google-play-scraper, Pandas, NumPy
