@@ -1,6 +1,6 @@
 # 🚕 Yassir Sentiment Analyzer — DziriBERT Intelligence
 
-<img width="1376" height="768" alt="Gemini_Generated_Image_zp2unzp2unzp2unz" src="https://github.com/user-attachments/assets/1b449fc9-f7df-499d-9aa1-8d735b2df180" />
+![DziriBERT Sentiment Intelligence Dashboard](assets/banner.png)
 
 [![Hugging Face Spaces](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-yellow?style=for-the-badge)](https://huggingface.co/spaces/hellosara/yassir-sentiment-analyzer)
 [![Model](https://img.shields.io/badge/Model-alger--ia%2Fdziribert__sentiment-blue?style=for-the-badge)](https://huggingface.co/alger-ia/dziribert_sentiment)
@@ -42,24 +42,23 @@ yassir-sentiment-project/
 ├── uv.lock               # Reproducible dependency lockfile managed by uv
 ├── .python-version       # Pinned Python runtime version
 └── README.md             # Project documentation
-```
+
 
 🚀 Quickstart & Local Installation
 This project uses uv for fast, deterministic Python environment management.
 
 1. Clone the repository
-   ```bash
 git clone [https://github.com/Latrechesara/yassir-sentiment-project.git](https://github.com/Latrechesara/yassir-sentiment-project.git)
 cd yassir-sentiment-project
-```
-3. Sync dependencies
-```bash
+
+2. Sync dependencies
+
 uv sync
-```
+
 3. Run the Gradio application
-```bash
+
 uv run python app.py
-```
+
 Once started, open your browser and navigate to the local port displayed in your terminal (typically http://127.0.0.1:7860).
 
 
