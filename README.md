@@ -42,23 +42,24 @@ yassir-sentiment-project/
 ├── uv.lock               # Reproducible dependency lockfile managed by uv
 ├── .python-version       # Pinned Python runtime version
 └── README.md             # Project documentation
-
+```
 
 🚀 Quickstart & Local Installation
 This project uses uv for fast, deterministic Python environment management.
 
 1. Clone the repository
+   ```bash
 git clone [https://github.com/Latrechesara/yassir-sentiment-project.git](https://github.com/Latrechesara/yassir-sentiment-project.git)
 cd yassir-sentiment-project
-
-2. Sync dependencies
-
+```
+3. Sync dependencies
+```bash
 uv sync
-
+```
 3. Run the Gradio application
-
+```bash
 uv run python app.py
-
+```
 Once started, open your browser and navigate to the local port displayed in your terminal (typically http://127.0.0.1:7860).
 
 
