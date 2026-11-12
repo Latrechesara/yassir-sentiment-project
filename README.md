@@ -1,6 +1,6 @@
 # 🚕 Yassir Sentiment Analyzer — DziriBERT Intelligence
 
-![DziriBERT Sentiment Intelligence Dashboard](assets/banner.png)
+![Uploading Gemini_Generated_Image_zp2unzp2unzp2unz.jpg…]()
 
 [![Hugging Face Spaces](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-yellow?style=for-the-badge)](https://huggingface.co/spaces/hellosara/yassir-sentiment-analyzer)
 [![Model](https://img.shields.io/badge/Model-alger--ia%2Fdziribert__sentiment-blue?style=for-the-badge)](https://huggingface.co/alger-ia/dziribert_sentiment)
